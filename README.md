@@ -1,2 +1,2 @@
 # nanoGPT
-SLM Karpathy Shakepear Model Training
+SLM Karpathy Shakespear Model Training
