@@ -44,3 +44,8 @@ pip install ollama sentence-transformers chromadb gradio pypdf
 (base) sanjeev@webmaster-ai nanoGPT % git pull
 (base) sanjeev@webmaster-ai nanoGPT % source venv/bin/activate
 (venv) (base) sanjeev@webmaster-ai nanoGPT %
+
+python3 data/chat/prepare.py
+export PYTORCH_ENABLE_MPS_FALLBACK=1
+python3 train.py config/finetune_chat.py --device=mps --compile=False --dtype=float32
+ 
