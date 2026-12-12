@@ -48,4 +48,9 @@ pip install ollama sentence-transformers chromadb gradio pypdf
 python3 data/chat/prepare.py
 export PYTORCH_ENABLE_MPS_FALLBACK=1
 python3 train.py config/finetune_chat.py --device=mps --compile=False --dtype=float32
- 
+
+
+ls -lh out-chat
+python3 sample.py --out_dir=out-chat --device=mps --start=$'### Instruction:\nExplain what a neural network is.\n### Response:\n' --max_new_tokens=200 --num_samples=1
+
+pip install sentence-transformers chromadb gradio pypdf
