@@ -37,3 +37,10 @@ mkdir ~/slm-rag && cd ~/slm-rag
 python3 -m venv venv
 source venv/bin/activate
 pip install ollama sentence-transformers chromadb gradio pypdf
+
+
+
+(base) sanjeev@webmaster-ai nanoGPT % cd "/Volumes/Extreme SSD/webmaster-ai/shakespeare/nanoGPT"
+(base) sanjeev@webmaster-ai nanoGPT % git pull
+(base) sanjeev@webmaster-ai nanoGPT % source venv/bin/activate
+(venv) (base) sanjeev@webmaster-ai nanoGPT %

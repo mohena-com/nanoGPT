@@ -1,0 +1,13 @@
+out_dir = 'out-chat'
+dataset = 'chat'
+init_from = 'gpt2'          # pretrained 124M GPT-2 weights
+eval_interval = 100
+eval_iters = 20
+log_interval = 10
+always_save_checkpoint = False
+batch_size = 4
+gradient_accumulation_steps = 8
+block_size = 512
+max_iters = 2000
+learning_rate = 3e-5
+decay_lr = False
