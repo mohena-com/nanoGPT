@@ -24,8 +24,16 @@ val has 111,540 tokens
 export PYTORCH_ENABLE_MPS_FALLBACK=1
 python3 train.py config/train_shakespeare_char.py --device=mps --compile=False --eval_iters=20 --log_interval=10 --batch_size=64 --block_size=256 --n_layer=6 --n_head=6 --n_embd=384 --max_iters=5000 --lr_decay_iters=5000 --dropout=0.2
 
-## Phase 4: Generate Shakespeare Text
-python3 sample.py --out_dir=out-shakespeare-char --device=mps
-
-## Phase 5: Generate Text
+## Phase 4: Generate Shakespeare Text 
 python3 sample.py --out_dir=out-shakespeare-char --device=mps --num_samples=3 --max_new_tokens=500
+
+## Ollama
+ollama serve &
+ollama run qwen2.5:7b
+/bye
+
+## RAG 
+mkdir ~/slm-rag && cd ~/slm-rag
+python3 -m venv venv
+source venv/bin/activate
+pip install ollama sentence-transformers chromadb gradio pypdf
